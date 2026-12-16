@@ -40,11 +40,12 @@ h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.2;color:var(--gold);margin:12p
 .footer-brand p{max-width:320px;margin:0;color:rgba(247,241,229,.75);font-size:.96rem;line-height:1.75}
 .footer-heading{margin:4px 0 14px;color:var(--gold);font-family:"Cinzel",serif;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
 .footer-links{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.site-footer nav.footer-links{position:static;inset:auto;width:auto;justify-content:flex-start;align-items:flex-start;gap:9px;padding:0;background:transparent;border:0;backdrop-filter:none;box-shadow:none;z-index:auto}
 .footer-links a{color:rgba(247,241,229,.8);font-family:"Source Serif 4",serif;font-size:.96rem;text-decoration:none;transition:color .2s ease}
 .footer-links a:hover,.footer-links a:focus-visible{color:var(--gold)}
 .footer-bottom{width:min(100%,1050px);margin:34px auto 0;padding-top:16px;border-top:1px solid rgba(244,201,93,.22);display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;color:rgba(247,241,229,.58);font-size:.8rem}
 .footer-bottom p{margin:0}
-@media(max-width:680px){.site-footer{padding:38px 22px 18px}.footer-inner{grid-template-columns:1fr;gap:26px;text-align:center}.footer-brand p{margin-inline:auto}.footer-links{align-items:center}.footer-bottom{margin-top:26px;justify-content:center;text-align:center}}
+@media(max-width:680px){.site-footer{padding:38px 22px 18px}.footer-inner{grid-template-columns:1fr;gap:26px;text-align:center}.footer-brand p{margin-inline:auto}.footer-links,.site-footer nav.footer-links{align-items:center;justify-content:center}.footer-bottom{margin-top:26px;justify-content:center;text-align:center}}
 @media(max-width:600px){nav{gap:15px;padding:14px 8px}nav a{font-size:.78rem}.hero{padding:82px 12px 20px}.intro{padding:25px 20px 55px}.intro p{font-size:1.04rem}}
 </style>
 </head>
