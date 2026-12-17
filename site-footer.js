@@ -1,0 +1,17 @@
+(()=>{const f=document.createElement("footer");f.className="sanctified-site-footer";f.innerHTML=`
+<div class="sf-inner"><div class="sf-brand"><a href="/sanctified/">Sanctified</a><p>A journey of healing, identity, and restoration through the transforming presence of Jesus.</p></div>
+<nav aria-label="Explore Sanctified"><h2>Explore</h2><a href="/sanctified/">Home</a><a href="/sanctified/about.html">About the Book</a><a href="/sanctified/chapters.html">Chapters</a><a href="/sanctified/contact.html">Contact</a></nav>
+<nav aria-label="Continue reading"><h2>Continue Reading</h2><a href="/sanctified/prologue.html">Begin with the Prologue</a><a href="/sanctified/sanctified-ch1.html">Read Chapter One</a><a href="/sanctified/chapters.html">Explore All Chapters</a></nav></div>
+<div class="sf-bottom"><span>© 2026 Bradley Hobbs. All rights reserved.</span><span>Sanctified · A life made new in Jesus</span></div>`;
+const s=document.createElement("style");s.textContent=`
+.sanctified-site-footer{position:relative!important;inset:auto!important;width:100%!important;margin:0!important;padding:clamp(38px,5vw,60px) 22px 19px!important;background:linear-gradient(145deg,#081629 0%,#102542 65%,#142c4c 100%)!important;border-top:2px solid #f4c95d!important;color:#f7f1e5!important;font-family:"Source Serif 4",Georgia,serif!important;line-height:1.7!important;text-align:left!important;box-sizing:border-box!important}
+.sanctified-site-footer *{box-sizing:border-box}.sanctified-site-footer .sf-inner{width:min(100%,1050px);margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:clamp(25px,5vw,68px);align-items:start}
+.sanctified-site-footer .sf-brand>a{display:inline-block;margin:0 0 10px;color:#f4c95d;font:700 clamp(1.4rem,2.4vw,1.8rem)/1.2 "Cinzel",Georgia,serif;letter-spacing:.04em;text-decoration:none}
+.sanctified-site-footer .sf-brand p{max-width:340px;margin:0;color:rgba(247,241,229,.76);font-size:.96rem;line-height:1.75}
+.sanctified-site-footer nav{position:static!important;inset:auto!important;width:auto!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:flex-start!important;gap:9px!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}
+.sanctified-site-footer nav h2{margin:3px 0 7px;color:#f4c95d;font:600 .78rem/1.4 "Cinzel",Georgia,serif;letter-spacing:.14em;text-transform:uppercase}
+.sanctified-site-footer nav a{display:block;width:fit-content;margin:0;color:rgba(247,241,229,.8);font:400 .96rem/1.5 "Source Serif 4",Georgia,serif;text-decoration:none;letter-spacing:0;text-transform:none}
+.sanctified-site-footer nav a:hover,.sanctified-site-footer nav a:focus-visible{color:#f4c95d}
+.sanctified-site-footer .sf-bottom{width:min(100%,1050px);margin:30px auto 0;padding-top:15px;border-top:1px solid rgba(244,201,93,.22);display:flex;justify-content:space-between;gap:8px 22px;flex-wrap:wrap;color:rgba(247,241,229,.58);font:400 .8rem/1.5 "Source Serif 4",Georgia,serif}
+@media(max-width:700px){.sanctified-site-footer{padding:35px 20px 18px!important}.sanctified-site-footer .sf-inner{grid-template-columns:1fr;gap:23px;text-align:center}.sanctified-site-footer .sf-brand p{margin-inline:auto}.sanctified-site-footer nav{align-items:center!important}.sanctified-site-footer nav a{width:auto}.sanctified-site-footer .sf-bottom{margin-top:24px;justify-content:center;text-align:center}}`;
+document.head.append(s);document.currentScript.before(f)})();
